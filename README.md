@@ -1,10 +1,7 @@
 # Skate Mod (Fabric, Minecraft 26.1.2)
-DOWNLOAD THE SKATEMOD.ZIP FILE EXTRACT IT AND OPEN IT
-## Setup
-1. Fill in the `CHANGE_ME` values in `gradle.properties` with the Loader, Fabric API, Mod Menu and Loom versions for 26.1.2 (see https://fabricmc.net/develop).
-2. Skins and models are already generated. To regenerate: `python3 tools/generate_skins.py`
-3. Build: `./gradlew build`, then take the jar from `build/libs/`.
-4. Install the jar alongside Fabric API and Mod Menu.
+DOWNLOAD THE SKATEMOD.ZIP 
+
+
 
 ## Items
 - Skateboard: right-click a block to place a board, then right-click the board to ride.
