@@ -1,7 +1,7 @@
 # Skate Mod (Fabric, Minecraft 26.1.2)
 DOWNLOAD THE SKATEMOD.ZIP 
 
-
+guys finaly the mod is out please give it a shot it took a lot of affort plz enjoy it
 
 ## Items
 - Skateboard: right-click a block to place a board, then right-click the board to ride.
